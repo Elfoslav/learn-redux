@@ -11,7 +11,7 @@ const Cart: React.FC = () => {
 	if (!cart) return null;
 
 	return (
-		<div className="p-4 border rounded shadow-md mx-auto h-[80vh] overflow-y-auto">
+		<div className="p-4 border rounded shadow-md mx-auto h-auto overflow-y-auto">
 			<h2 className="text-2xl font-bold mb-4">Cart</h2>
 
 			{cart.length === 0 ? (

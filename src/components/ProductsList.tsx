@@ -26,7 +26,7 @@ const ProductList: React.FC<Props> = ({ products }) => {
 	return (
 		<div className="flex flex-col md:flex-row gap-6 p-6">
 			{/* Products Grid */}
-			<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 flex-1">
+			<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-5 flex-1">
 				{products.map((product) => (
 					<div
 						key={product.id}
