@@ -31,16 +31,17 @@ const ProductList: React.FC<Props> = ({ products }) => {
 					<div
 						key={product.id}
 						className={clsx(
-							"border p-4 rounded shadow-sm transition-all",
+							"border p-4 rounded shadow-sm transition-all h-full flex flex-col",
 							isInCart(product.id)
-								? "border-blue-500 bg-blue-50" // highlighted if in cart
+								? "border-blue-500 bg-blue-50"
 								: "border-gray-300 bg-white"
 						)}
 					>
 						<h3 className="font-semibold mb-2">{product.title}</h3>
 
-						<div className="flex flex-col gap-2 justify-between h-full">
+						<div className="flex flex-col justify-between flex-1">
 							<p>{product.body.substring(0, 50)}...</p>
+
 							<button
 								className="mt-2 px-3 py-1 bg-blue-500 text-white rounded hover:bg-blue-600 transition-colors"
 								onClick={() => dispatch(addToCart(product))}
